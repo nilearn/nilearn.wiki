@@ -9,6 +9,6 @@ If you lack a feature or find a bug, please also create a new issue in the GitHu
 ### Example user feedback
 Nisl is fantastic, I really enjoyed it but...
 
-contact: JohnDoe
+contact: JohnDoe at mail dot com
 
 ***
