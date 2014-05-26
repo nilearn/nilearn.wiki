@@ -17,3 +17,5 @@ The goals of this project are:
 
 3. To merge the enhancements and cleanups that have been done in nilearn and scikit-learn to this code
    - There are enhancements to the Python code in scikit-learn (such as test coverage https://github.com/scikit-learn/scikit-learn/pull/3165 ), as well as CSS/HTML cleanup in nilearn.
+
+While goal 1 is the main goal of this project, goals 2 and 3 should be tackled before, as they are necessary to establish the quality assurance of the project.
