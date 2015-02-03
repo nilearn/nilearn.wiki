@@ -1,6 +1,6 @@
 # Place and time
 
-The sprint will happen at the Inria Alan Turing building and will last the whole day (standard working hours). Directions to the building can be found [here](http://www.inria.fr/en/centre/saclay/overview/practical-info/how-to-reach-the-centre).
+The sprint will happen at the Inria Alan Turing building (Grace Hopper room) and will last the whole day (standard working hours). Directions to the building can be found [here](http://www.inria.fr/en/centre/saclay/overview/practical-info/how-to-reach-the-centre).
 
 The focus of this sprint will be on cleaning up documentation and API before the 0.1 release and fixing remaining blocking issues.
 
