@@ -21,4 +21,4 @@ Please add your name below, if you are planning to attend. Also Feel free to men
 
 * Mehdi Rahim (whole day)
 
-* Yannick Schwartz (whole day)
+* Yannick Schwartz (whole day) -> PR on Decoder
