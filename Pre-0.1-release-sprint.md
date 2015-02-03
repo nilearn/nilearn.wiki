@@ -26,3 +26,5 @@ Please add your name below, if you are planning to attend. Also feel free to men
 * Alexandre Abraham (whole day) #30 #337 #386
 
 * Michael Eickenberg (morning) solve matplotlib 1.4.2 colorbar problem, ImageCropper
+
+* Andrés Hoyos (whole day)
