@@ -18,3 +18,5 @@ Please add your name below, if you are planning to attend:
 * Loïc Estève (whole day)
 
 * Gaël Varoquaux (whole day)
+
+* Mehdi Rahim (whole day)
