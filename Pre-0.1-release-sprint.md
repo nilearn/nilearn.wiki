@@ -1,3 +1,18 @@
-The focus of this sprint is on cleaning up documentation and API before the 0.1 release and fixing remaining blocking issues.
+# Place and time
 
-A list of github issues to work on can be found [here](https://github.com/nilearn/nilearn/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22pre+0.1+release+sprint%22).
+The sprint will happen at the INRIA Türing building and will last the whole day (standard working hours). Directions to the building can be found [here](http://www.inria.fr/en/centre/saclay/overview/practical-info/how-to-reach-the-centre).
+
+The focus of this sprint will be on cleaning up documentation and API before the 0.1 release and fixing remaining blocking issues.
+
+# Proposed issues
+A list of github issues to work on during the sprint can be found [here](https://github.com/nilearn/nilearn/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22pre+0.1+release+sprint%22).
+
+A list of other github issues planned for the 0.1 release is [here](https://github.com/nilearn/nilearn/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.1).
+
+For both of them, the "Easy" label is meant to highlight the more accessible issues.
+
+# Attendants
+
+Please add your name below, if you are planning to attend:
+
+* Loïc Estève (whole day)
