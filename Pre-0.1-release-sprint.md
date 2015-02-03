@@ -16,3 +16,5 @@ For both of them, the "Easy" label is meant to highlight the more accessible iss
 Please add your name below, if you are planning to attend:
 
 * Loïc Estève (whole day)
+
+* Gaël Varoquaux (whole day)
