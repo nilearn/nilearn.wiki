@@ -20,3 +20,5 @@ Please add your name below, if you are planning to attend. Also Feel free to men
 * Gaël Varoquaux (whole day)
 
 * Mehdi Rahim (whole day)
+
+* Yannick Schwartz (whole day)
