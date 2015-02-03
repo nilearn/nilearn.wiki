@@ -4,6 +4,21 @@ The sprint will happen at the Inria Alan Turing building (Grace Hopper room) and
 
 The focus of this sprint will be on cleaning up documentation and API before the 0.1 release and fixing remaining blocking issues.
 
+# Pre sprint setup
+Follow the instructions [there](http://nilearn.github.io/introduction.html#installation) to install all the dependencies, namely numpy, scipy, scikit-learn and matplotlib, if needed.
+
+In order to contribute to nilearn, you need to fork the nilearn project going [there](https://github.com/nilearn/nilearn).
+
+Clone your own github fork:
+```
+git clone https://github.com/your_github_user_name/nilearn.git
+```
+
+TBC
+
+Please complain loudly if the instructions are not clear enough, improving them could be your first contribution to the sprint!
+
+
 # Proposed issues
 A list of github issues to work on during the sprint can be found [here](https://github.com/nilearn/nilearn/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22pre+0.1+release+sprint%22).
 
