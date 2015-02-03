@@ -13,7 +13,7 @@ For both of them, the "Easy" label is meant to highlight the more accessible iss
 
 # Attendants
 
-Please add your name below, if you are planning to attend. Also Feel free to mention if you have something in mind you want to work on during the sprint:
+Please add your name below, if you are planning to attend. Also feel free to mention if you have something in mind you want to work on during the sprint:
 
 * Loïc Estève (whole day)
 
