@@ -49,3 +49,5 @@ Please add your name below, if you are planning to attend. Also feel free to men
 * Danilo Bzdok (whole day) debug FastICA versus CanICA on HCP rest data?
 
 * Bertrand Thirion (morning) -> any issue for 0.1
+
+* Salma Bougacha (morning/whole day)
