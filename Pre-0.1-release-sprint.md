@@ -1,5 +1,5 @@
 # Focus of the sprint
-The goal is have nilearn 0.1 released by the end of the sprint, say by 6pm. The focus of this sprint will be on cleaning up documentation and fixing remaining blocking issues.
+The goal is to have nilearn 0.1 released by the end of the sprint, say by 6pm. The focus of this sprint will be on cleaning up documentation and fixing remaining blocking issues.
 
 Having said that, nobody will get in the way of intrinsic motivation, so feel free to work on whatever tickles your fancy on this particular day. 
 
