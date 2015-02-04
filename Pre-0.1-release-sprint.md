@@ -47,3 +47,5 @@ Please add your name below, if you are planning to attend. Also feel free to men
 * Óscar Nájera (whole day) sphinx-gallery integration
 
 * Danilo Bzdok (whole day) debug FastICA versus CanICA on HCP rest data?
+
+* Bertrand Thirion (morning) -> any issue for 0.1
