@@ -51,3 +51,4 @@ Please add your name below, if you are planning to attend. Also feel free to men
 * Bertrand Thirion (morning) -> any issue for 0.1
 
 * Salma Bougacha (morning/whole day)
+* elvis dohmatob (whole day): merge PR219 (SpaceNet) !
