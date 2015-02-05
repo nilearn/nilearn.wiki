@@ -5,8 +5,8 @@ Having said that, nobody will get in the way of intrinsic motivation, so feel fr
 
 Issues have been tagged to help prioritising:
 * [Blocking issues](https://github.com/nilearn/nilearn/issues?q=is%3Aopen+label%3AImportant+milestone%3A%22pre+0.1+release+sprint%22)
-* [Nice to have](https://github.com/nilearn/nilearn/milestones/0.1) issues
 * [Issues](https://github.com/nilearn/nilearn/milestones/pre%200.1%20release%20sprint) that would make sense to tackle during the sprint. Amongst those the ones that are meant to be more [accessible](https://github.com/nilearn/nilearn/issues?q=is%3Aopen+label%3AEasy+milestone%3A%22pre+0.1+release+sprint%22)
+* [Nice to have](https://github.com/nilearn/nilearn/milestones/0.1) issues
 
 # Place and time
 
