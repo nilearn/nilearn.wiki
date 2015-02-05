@@ -55,7 +55,7 @@ Please add your name below, if you are planning to attend. Also feel free to men
 
 * Gaël Varoquaux (whole day)
 
-* Mehdi Rahim (whole day) #389
+* Mehdi Rahim (whole day) ~~#389~~ #368
 
 * Yannick Schwartz (whole day) -> PR on Decoder
 
