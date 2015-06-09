@@ -4,10 +4,11 @@
 
 # Practical informations
 
-Dates: 13th & 14th of July 2015
+Dates: 13th -- 17th of July 2015
 Locations: not determined yet
 * 13th, maybe Inria Saclay or Telecom
 * 14th, probably La Paillasse
+* 15th-17th: to be decided (Inria Saclay or Telecom)
 
 # Pre sprint setup
 Follow the instructions [there](http://nilearn.github.io/introduction.html#installation) to install all the dependencies, namely numpy, scipy, scikit-learn and matplotlib, if needed.
@@ -49,3 +50,4 @@ your_favourite_browser _build/html/index.html
 Please add your name below, if you are planning to attend. Also feel free to mention if you have something in mind you want to work on during the sprint:
 
 * Alexandre ABRAHAM
+* Bertrand THIRION: July 15-17 [Nistats + Nilearn e.g. old RPBI PR]
