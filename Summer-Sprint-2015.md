@@ -52,3 +52,4 @@ Please add your name below, if you are planning to attend. Also feel free to men
 * Alexandre ABRAHAM
 * Bertrand THIRION: July 15-17 [Nistats + Nilearn e.g. old RPBI PR]
 * Arthur MENSCH
+* Kamalaker Dadi
