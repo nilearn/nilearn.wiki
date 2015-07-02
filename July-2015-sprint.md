@@ -8,4 +8,4 @@ Practical information
 People present and tasks
 =========================
 
-* Gael Varoquaux
+* Gael Varoquaux: reviewing and merging
