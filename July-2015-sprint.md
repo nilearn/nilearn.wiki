@@ -1,6 +1,8 @@
 Practical information
 ======================
 
+* Where and how: https://github.com/mne-tools/mne-python/wiki/NeuroCoding-2015
+
 * Discussion: https://github.com/nilearn/nilearn/issues/616
 
 * Milestone (the set of issues that we'd like tackled): https://github.com/nilearn/nilearn/milestones/july_2014_sprint
