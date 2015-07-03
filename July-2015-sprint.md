@@ -11,3 +11,4 @@ People present and tasks
 =========================
 
 * Gael Varoquaux: reviewing and merging
+* Bertrand Thirion: Nistats [pandas-based design matrices] + some of [535, 489, 445, 212, 194]
