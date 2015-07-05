@@ -12,4 +12,4 @@ People present and tasks
 
 * Gael Varoquaux: reviewing and merging
 * Bertrand Thirion: Nistats [pandas-based design matrices] + some of [[#535](../../issues/535), [#489](../../issues/489), [#445](../../issues/445), [#212](../../issues/212), [#194](../../issues/194)]
-* Alexandre Abraham: dictionary learning integration with Arthur, region extraction methods ([#633](../../issues/633)) with Kamalakar
+* Alexandre Abraham: dictionary learning integration ([#634](../../issues/634)) with Arthur, region extraction methods ([#633](../../issues/633)) with Kamalakar
