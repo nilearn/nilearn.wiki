@@ -20,3 +20,4 @@ People present and tasks
      https://github.com/PyMVPA/PyMVPA/blob/master/mvpa2/mappers/skl_adaptor.py
   2. Implementation of convenience IO functionality for future BIDS-compliant fMRI datasets
      http://bids.neuroimaging.io -- there is a connection with Bertrand's task
+* Thomas Deneux: visitor, will learn about nilearn by trying to take on a "beginner" task
