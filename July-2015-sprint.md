@@ -21,3 +21,4 @@ People present and tasks
   2. Implementation of convenience IO functionality for future BIDS-compliant fMRI datasets
      http://bids.neuroimaging.io -- there is a connection with Bertrand's task
 * Thomas Deneux: visitor, will learn about nilearn by trying to take on a "beginner" task
+* Salma Bougacha (July 15 or 16, may be remotely): nilearn tangent space (PR #227), pyHRF (doc /GLM)
