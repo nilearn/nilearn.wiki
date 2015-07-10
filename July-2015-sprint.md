@@ -22,4 +22,4 @@ People present and tasks
      http://bids.neuroimaging.io -- there is a connection with Bertrand's task
 * Thomas Deneux: visitor, will learn about nilearn by trying to take on a "beginner" task
 * Salma Bougacha (July 15 or 16, may be remotely): nilearn tangent space embedding PR [#227], pyHRF (doc /GLM)
-* Chris Gorgolewski: Neurovault downloader ([#640]), visualisation([#639], [#545], [#455], [#212]), anything BIDS related.
+* Chris Gorgolewski: Neurovault downloader ([#640](../issues/640)), visualisation([#639](../issues/639), [#545](../issues/545), [#455](../issues/455), [#212](../issues/212)), anything BIDS related.
