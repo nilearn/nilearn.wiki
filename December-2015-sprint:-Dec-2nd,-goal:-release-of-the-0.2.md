@@ -1,5 +1,12 @@
 Venue: Grace Hopper room, Turing building, INRIA
 
+Priorities:
+
+- Merging the big pending PRs,
+- Releasing 0.2
+- https://github.com/nilearn/nilearn/milestones/0.1.5
+- https://github.com/nilearn/nilearn/milestones/0.2
+
 People present (on site and remote) & task
 ===========================================
 
