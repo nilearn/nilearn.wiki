@@ -14,6 +14,6 @@ People present (on site and remote) & task
 * Kamalakar (on site): PR #651 Region Extractor and PR #806 Megatrawls
 * Bertrand (on site -- morning only): reviewing PRs
 * Mehdi (on site):  Sphinx documentation.
-
+* Ben (remote): work on NeuroVault examples, review Haxby 2011 dataset fetcher status.
 
 
