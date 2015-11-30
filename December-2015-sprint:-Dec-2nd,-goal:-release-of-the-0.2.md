@@ -15,5 +15,6 @@ People present (on site and remote) & task
 * Bertrand (on site -- morning only): reviewing PRs
 * Mehdi (on site):  Sphinx documentation.
 * Ben (remote): work on NeuroVault examples, review Haxby 2011 dataset fetcher status.
+* Andres (on site): Decoding object
 
 
