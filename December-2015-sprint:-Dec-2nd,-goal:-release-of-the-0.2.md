@@ -17,5 +17,6 @@ People present (on site and remote) & task
 * Ben (remote): work on NeuroVault examples, review Haxby 2011 dataset fetcher status.
 * Andres (on site): Decoding object
 * Elvis (on site): SpaceNet + bug-killing
+* Arthur (on site): Dictionary learning PR
 
 
