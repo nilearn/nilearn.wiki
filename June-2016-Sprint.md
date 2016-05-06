@@ -1,0 +1,19 @@
+* Will take place on June 8-10 in Paris:
+  - June 8th at Alan Turing Saclay,
+  - June 9th at the BIS workshop, run Simone Iff, Inria Paris. 
+  - June 10th at Alan Turing, Saclay (afternoon only)
+
+* We plan to work on the following topics:
+  - The decoder object, see e.g. https://github.com/nilearn/nilearn/pull/698
+  - add support for BIDS, 
+  - fetchers for NeuroVault and OpenfMRI (using the new API)
+  - plan the integration with CRN to be performed in August
+  - discuss BIDS Derivatives Extension
+  - nistats: discuss BIDS Model Extension and how it could be integrated with nistats
+  - metaanalysis using NeuroVault data
+  - discuss what changes need to be implemented to NeuroVault to make it more useful for the purpose of meta analyses
+
+This workshop is funded but the MetaMRI Inria-associated team and the Inria@SiliconValley program.
+See: https://project.inria.fr/siliconvalley/bis2016-day2/
+
+Please contact @bthirion if you are interested to join.
