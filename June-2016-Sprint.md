@@ -10,10 +10,10 @@
   - plan the integration with CRN to be performed in August
   - discuss BIDS Derivatives Extension
   - nistats: discuss BIDS Model Extension and how it could be integrated with nistats
-  - metaanalysis using NeuroVault data
+  - meta-analysis using NeuroVault data
   - discuss what changes need to be implemented to NeuroVault to make it more useful for the purpose of meta analyses
 
 This workshop is funded but the MetaMRI Inria-associated team and the Inria@SiliconValley program.
 See: https://project.inria.fr/siliconvalley/bis2016-day2/
 
-Please contact @bthirion if you are interested to join.
+Please contact @bthirion if you are interested in joining.
