@@ -1,6 +1,6 @@
 * Will take place on June 8-10 in Paris:
-  - June 8th at Alan Turing Saclay,
-  - June 9th at the BIS workshop, run Simone Iff, Inria Paris. 
+  - June 8th at Alan Turing Saclay, ([access](http://www.inria.fr/centre/saclay/presentation/infos-pratiques/comment-venir))
+  - June 9th at the BIS workshop, **run Simone Iff, Inria Paris. Salle Gilles Kahn**.
   - June 10th at Alan Turing, Saclay (afternoon only)
 
 * We plan to work on the following topics:
