@@ -12,7 +12,7 @@
   - nistats: discuss BIDS Model Extension and how it could be integrated with nistats
   - meta-analysis using NeuroVault data
   - discuss what changes need to be implemented to NeuroVault to make it more useful for the purpose of meta analyses
-  - implement a tool for clustering of brain structures using structural connectivity information (https://ww5.aievolution.com/hbm1601/index.cfm?do=abs.viewAbs&abs=2344) while making it compatibility with the Human Connectome Project CIFTI file format.
+  - implement a tool for clustering of brain structures using structural connectivity information ([Gallardo et al OHBM 2016](https://ww5.aievolution.com/hbm1601/index.cfm?do=abs.viewAbs&abs=2344)) while making it compatibility with the Human Connectome Project CIFTI2 file format.
 
 This workshop is funded but the MetaMRI Inria-associated team and the Inria@SiliconValley program.
 See: https://project.inria.fr/siliconvalley/bis2016-day2/
