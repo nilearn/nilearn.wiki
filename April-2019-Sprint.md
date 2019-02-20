@@ -3,8 +3,9 @@
 
 ***
 
-## Location(s): *TBD*  
-We intend to host most of the sprint in the city, and are contemplating one day at Alan Turing or Neurospin facilities at INRIA-Saclay. 
+## Location(s): *To Be Decided*  
+We intend to host most of the sprint in the city of Paris, and are contemplating one day at Alan Turing or Neurospin facilities at INRIA-Saclay.  
+All remote contributors are welcome to join us!
 
 ***
 
@@ -18,8 +19,8 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 **Interested in participating?**  
 Add your info at the ***end*** of this table:
 
-| Serial # | Full Name | GitHub handle | Participation Dates |
-| --- | --- | --- | --- |
-| 1 | Kshitij Chawla | @kchawla-pi | 15-19 |
-| 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 |
-| 3 | Bertrand Thirion | @bthirion | 15-19 |
+| Serial # | Full Name | GitHub handle | Participation Dates | Reomte |
+| --- | --- | --- | --- | --- |
+| 1 | Kshitij Chawla | @kchawla-pi | 15-19 | No |
+| 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 | No |
+| 3 | Bertrand Thirion | @bthirion | 15-19 | No |
