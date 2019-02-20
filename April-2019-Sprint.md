@@ -20,8 +20,9 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 On-site contributors, please register yourself here before March 16.
 Add your info at the ***end*** of this table:
 
-| Serial # | Full Name | GitHub handle | Participation Dates | Reomte |
+| Serial # | Full Name | GitHub handle | Participation Dates | Remote |
 | --- | --- | --- | --- | --- |
 | 1 | Kshitij Chawla | @kchawla-pi | 15-19 | No |
 | 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 | No |
 | 3 | Bertrand Thirion | @bthirion | 15-19 | No |
+| 4 | Kamalaker Dadi | @KamalakerDadi | 15-19 | No |
