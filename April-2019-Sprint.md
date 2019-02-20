@@ -11,9 +11,15 @@ We intend to host most of the sprint in the city, and are contemplating one day 
 ## Topics: *You Tell Us*
 If there are topics, issues, bugs, features, etc that you think should be attended to pronto and are good candidates for a sprint, List them here.
 
+***
 
-* [PR#1336 ReNA: fast agglomerative clustering](https://github.com/nilearn/nilearn/pull/1336) (Thomas Bazeille)
-* long-standing bugs in matplotlib surface plots:
-  - https://github.com/nilearn/nilearn/issues/1697
-  - https://github.com/nilearn/nilearn/issues/1738
-  - https://neurostars.org/t/thresholded-surface-plot-with-nilearn/2992
+## Participants:
+
+**Interested in participating?**  
+Add your info at the ***end*** of this table:
+
+| Serial # | Full Name | GitHub handle | Participation Dates |
+| --- | --- | --- | --- |
+| 1 | Kshitij Chawla | @kchawla-pi | 15-19 |
+| 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 |
+| 3 | Bertrand Thirion | @bthirion | 15-19 |
