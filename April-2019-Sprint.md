@@ -10,13 +10,14 @@ All remote contributors are welcome to join us!
 ***
 
 ## Topics: *You Tell Us*
-If there are topics, issues, bugs, features, etc that you think should be attended to pronto and are good candidates for a sprint, List them here.
+If there are topics, issues, bugs, features, etc that you think should be attended to pronto and are good candidates for a sprint, list them here.  
 
 ***
 
 ## Participants:
 
 **Interested in participating?**  
+On-site contributors, please register yourself here before March 16.
 Add your info at the ***end*** of this table:
 
 | Serial # | Full Name | GitHub handle | Participation Dates | Reomte |
