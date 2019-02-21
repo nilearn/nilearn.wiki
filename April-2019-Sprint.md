@@ -19,7 +19,7 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 ## Participants:
 
 **Interested in participating?**  
-On-site contributors, please register yourself here before March 16.
+On-site & remote contributors, please register yourself here before March 16.
 Add your info at the ***end*** of this table:
 
 | Serial # | Full Name | GitHub handle | Participation Dates | Remote |
