@@ -1,3 +1,5 @@
+### Sprint for: Nilearn & Nistats
+
 **April 15-19, 2019**  
 *Greater Paris Area, France*
 
