@@ -36,3 +36,4 @@ Add your info at the ***end*** of this table:
 | 3 | Bertrand Thirion | @bthirion | 15-19 | No |
 | 4 | Kamalaker Dadi | @KamalakerDadi | 15-19 | No |
 | 5 | Binh Nguyen | @tbng | 15-19 | No |
+| 6 | Thomas Bazeille | @thomasbazeille | 15-19 | No |
