@@ -39,3 +39,4 @@ Add your info at the ***end*** of this table:
 | 6 | Thomas Bazeille | @thomasbazeille | 15-19 | No |
 | 7 | Julia Huntenburg | @juhuntenburg | 15-19 | No |
 | 8 | Greg Kiar | @gkiar | 15-19 | No |
+| 9 | Jake Vogel | @illdopejake | 15-19 | No |
