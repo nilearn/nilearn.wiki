@@ -20,7 +20,13 @@ If there are topics, issues, bugs, features, etc that you think should be attend
   - https://github.com/nilearn/nilearn/issues/1738
   - https://neurostars.org/t/thresholded-surface-plot-with-nilearn/2992
 
+***
 
+## How can we make it easier for you?
+
+If you are participating onsite and have specific requirements regarding food and/or accessibility, please mention that in this anonymous form, or email me: kshitij.chawla@inria.fr
+
+https://goo.gl/forms/jsFQhACfNLTDZBJ52
 ***
 
 ## Participants:
