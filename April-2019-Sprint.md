@@ -28,7 +28,7 @@ If you are participating onsite and have specific requirements regarding food an
 
 https://goo.gl/forms/jsFQhACfNLTDZBJ52
 
-If we are unable to attend to any need we will update the status here if he form was used, or we will email you if you used the email option.
+If we are unable to attend to any need we will update the status here if the form was used, or we will email you if you used the email option.
 ***
 
 ## Participants:
