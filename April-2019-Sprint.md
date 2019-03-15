@@ -22,7 +22,7 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 
 ***
 
-## How can we make it easier for you?
+## Diet & Accessibility: How can we make it easier for you?
 
 If you are participating onsite and have specific requirements regarding food and/or accessibility, please mention that in this anonymous form, or email me: kshitij.chawla@inria.fr
 
