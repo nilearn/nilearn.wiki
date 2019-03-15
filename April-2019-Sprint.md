@@ -27,6 +27,8 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 If you are participating onsite and have specific requirements regarding food and/or accessibility, please mention that in this anonymous form, or email me: kshitij.chawla@inria.fr
 
 https://goo.gl/forms/jsFQhACfNLTDZBJ52
+
+If we are unable to attend to any need we will update the status here if he form was used, or we will email you if you used the email option.
 ***
 
 ## Participants:
