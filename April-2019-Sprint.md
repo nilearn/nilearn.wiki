@@ -1,12 +1,19 @@
-### Sprint for: Nilearn & Nistats
+ ### Sprint for: Nilearn & Nistats
 
 **April 15-19, 2019**  
 *Greater Paris Area, France*
 
 ***
 
-## Location(s): *To Be Decided*  
-We intend to host most of the sprint in the city of Paris, and are contemplating one day at Alan Turing or Neurospin facilities at INRIA-Saclay.  
+## Location(s): 
+April 15, 17, 18, 19  (M, W Th, F)  
+ - INRIA-Paris 
+ 
+April 16  (Tu)  
+ - INRIA-Saclay
+
+(Address/map hyperlink will be added closer to the sprint date.)
+
 All remote contributors are welcome to join us!
 
 ***
