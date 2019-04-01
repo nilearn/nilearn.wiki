@@ -57,7 +57,7 @@ Add your info at the ***end*** of this table:
 | 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 | No | ? |
 | 3 | Bertrand Thirion | @bthirion | 15-19 | No | ? |
 | 4 | Kamalaker Dadi | @KamalakerDadi | 15-19 | No | ? |
-| 5 | Binh Nguyen | @tbng | 15-19 | No | ? |
+| 5 | Binh Nguyen | @tbng | 15-19 | No | 5 |
 | 6 | Thomas Bazeille | @thomasbazeille | 15-19 | No | ? |
 | 7 | Julia Huntenburg | @juhuntenburg | 15-18 | No | ? |
 | 8 | Greg Kiar | @gkiar | 15-19 | No | ? |
@@ -65,4 +65,4 @@ Add your info at the ***end*** of this table:
 | 10 | Elizabeth DuPre | @emdupre | 15-19 | No | ? |
 | 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 or 15-19 | No | ? |
 | 12 | Franz Liem | @fliem | 15-17 | No | ? |
-| 13 | Jerome-Alexis Chevalier | @ja-che | 15-19 | No | ? |
+| 13 | Jerome-Alexis Chevalier | @ja-che | 15-19 | No | 1 |
