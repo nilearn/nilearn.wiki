@@ -29,7 +29,7 @@ If there are topics, issues, bugs, features, etc that you think should be attend
    - https://neurostars.org/t/thresholded-surface-plot-with-nilearn/2992
 3. surface-based searchlight decoding (PR coming soon... Sylvain Takerkart)
 4. better and less resting-state examples
-   - Integrate new development dataset #1953
+   - Integrate new development dataset https://github.com/nilearn/nilearn/pull/1953
    - Remove redundant examples and try to make things more didactic while lighter
 
 
