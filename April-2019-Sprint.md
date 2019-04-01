@@ -18,16 +18,16 @@ All remote contributors are welcome to join us!
 
 ***
 
-## Features planned for work
+## Projects
 
 If there are topics, issues, bugs, features, etc that you think should be attended to pronto and are good candidates for a sprint, list them here.  
 
-* [PR#1336 ReNA: fast agglomerative clustering](https://github.com/nilearn/nilearn/pull/1336) (Thomas Bazeille)
-* long-standing bugs in matplotlib surface plots:
-  - https://github.com/nilearn/nilearn/issues/1697
-  - https://github.com/nilearn/nilearn/issues/1738
-  - https://neurostars.org/t/thresholded-surface-plot-with-nilearn/2992
-* surface-based searchlight decoding (PR coming soon... Sylvain Takerkart)
+1. [PR#1336 ReNA: fast agglomerative clustering](https://github.com/nilearn/nilearn/pull/1336) (Thomas Bazeille)
+2. long-standing bugs in matplotlib surface plots:
+   - https://github.com/nilearn/nilearn/issues/1697
+   - https://github.com/nilearn/nilearn/issues/1738
+   - https://neurostars.org/t/thresholded-surface-plot-with-nilearn/2992
+3. surface-based searchlight decoding (PR coming soon... Sylvain Takerkart)
 
 
 ***
@@ -47,18 +47,18 @@ If we are unable to attend to any need we will update the status here if the for
 On-site & remote contributors, please register yourself here before March 16.
 Add your info at the ***end*** of this table:
 
-| Serial # | Full Name | GitHub handle | Participation Dates | Remote |
-| --- | --- | --- | --- | --- |
-| 1 | Kshitij Chawla | @kchawla-pi | 15-19 | No |
-| 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 | No |
-| 3 | Bertrand Thirion | @bthirion | 15-19 | No |
-| 4 | Kamalaker Dadi | @KamalakerDadi | 15-19 | No |
-| 5 | Binh Nguyen | @tbng | 15-19 | No |
-| 6 | Thomas Bazeille | @thomasbazeille | 15-19 | No |
-| 7 | Julia Huntenburg | @juhuntenburg | 15-18 | No |
-| 8 | Greg Kiar | @gkiar | 15-19 | No |
-| 9 | Jake Vogel | @illdopejake | 15-19 | No |
-| 10 | Elizabeth DuPre | @emdupre | 15-19 | No | 
-| 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 or 15-19 | No | 
-| 12 | Franz Liem | @fliem | 15-17 | No | 
-| 13 | Jerome-Alexis Chevalier | @ja-che | 15-19 | No | 
+| Serial # | Full Name | GitHub handle | Participation Dates | Remote | Project |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Kshitij Chawla | @kchawla-pi | 15-19 | No | ? |
+| 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 | No | ? |
+| 3 | Bertrand Thirion | @bthirion | 15-19 | No | ? |
+| 4 | Kamalaker Dadi | @KamalakerDadi | 15-19 | No | ? |
+| 5 | Binh Nguyen | @tbng | 15-19 | No | ? |
+| 6 | Thomas Bazeille | @thomasbazeille | 15-19 | No | ? |
+| 7 | Julia Huntenburg | @juhuntenburg | 15-18 | No | ? |
+| 8 | Greg Kiar | @gkiar | 15-19 | No | ? |
+| 9 | Jake Vogel | @illdopejake | 15-19 | No | ? |
+| 10 | Elizabeth DuPre | @emdupre | 15-19 | No | ? |
+| 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 or 15-19 | No | ? |
+| 12 | Franz Liem | @fliem | 15-17 | No | ? |
+| 13 | Jerome-Alexis Chevalier | @ja-che | 15-19 | No | ? |
