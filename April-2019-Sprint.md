@@ -18,7 +18,8 @@ All remote contributors are welcome to join us!
 
 ***
 
-## Topics: *You Tell Us*
+## Features planned for work
+
 If there are topics, issues, bugs, features, etc that you think should be attended to pronto and are good candidates for a sprint, list them here.  
 
 * [PR#1336 ReNA: fast agglomerative clustering](https://github.com/nilearn/nilearn/pull/1336) (Thomas Bazeille)
