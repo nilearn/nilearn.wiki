@@ -63,6 +63,6 @@ Add your info at the ***end*** of this table:
 | 8 | Greg Kiar | @gkiar | 15-19 | No | ? |
 | 9 | Jake Vogel | @illdopejake | 15-19 | No | ? |
 | 10 | Elizabeth DuPre | @emdupre | 15-19 | No | ? |
-| 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 or 15-19 | No | ? |
+| 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 or 15-19 | No | 3 |
 | 12 | Franz Liem | @fliem | 15-17 | No | ? |
 | 13 | Jerome-Alexis Chevalier | @ja-che | 15-19 | No | 1 |
