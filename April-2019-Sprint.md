@@ -31,7 +31,8 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 4. better and less resting-state examples
    - Integrate new development dataset https://github.com/nilearn/nilearn/pull/1953
    - Remove redundant examples and try to make things more didactic while lighter
-
+5. resume the decoder object
+   - https://github.com/nilearn/nilearn/pull/698
 
 ***
 
