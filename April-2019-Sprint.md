@@ -36,6 +36,7 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 6. Create reporting functionality for Nilearn objects, similar to FSL's html reports:
    - giving summary statistics, plots, graphs, details about the analysis.
    - as an HTML Page, options to save to disk or embed in notebooks.
+7. Integrate Nistats into Nilearn.
 
 ***
 
