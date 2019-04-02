@@ -60,7 +60,7 @@ Add your info at the ***end*** of this table:
 | 1 | Kshitij Chawla | @kchawla-pi | 15-19 | No | ? |
 | 2 | Gael Varoquaux | @GaelVaroquaux | 15-19 | No | ? |
 | 3 | Bertrand Thirion | @bthirion | 15-19 | No | ? |
-| 4 | Kamalaker Dadi | @KamalakerDadi | 15-19 | No | 5 |
+| 4 | Kamalaker Dadi | @KamalakerDadi | 15-18 | No | 5 |
 | 5 | Binh Nguyen | @tbng | 15-19 | No | 5 |
 | 6 | Thomas Bazeille | @thomasbazeille | 15-19 | No | ? |
 | 7 | Julia Huntenburg | @juhuntenburg | 15-18 | No | ? |
