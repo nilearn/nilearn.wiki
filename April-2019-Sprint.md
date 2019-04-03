@@ -7,8 +7,13 @@
 
 ## Location(s): 
 April 15, 17, 18, 19  (M, W Th, F)  
- - INRIA-Paris 
- 
+```
+Centre de Recherche Interdisciplinaire (CRI) 
+8 Rue Charles V 
+75004 Paris
+```
+https://goo.gl/maps/kMxkN6cVyM42
+
 April 16  (Tu)  
  - INRIA-Saclay
 
