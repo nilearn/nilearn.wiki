@@ -56,7 +56,10 @@ If we are unable to attend to any need we will update the status here if the for
 ### On-Site Registration Closes on Friday, April 5th 2019 2PM Paris Time (8AM New York Time)
 
 **Interested in participating?**  
-On-site & remote contributors, please register yourself here before March 16.
+On-site & remote contributors, please register yourself here before April 5.  
+
+If there's a specific project that you want to work on, add its number. Use commas to separate multiple projects.  
+
 Add your info at the ***end*** of this table:
 
 | Serial # | Full Name | GitHub handle | Participation Dates | Remote | Project |
