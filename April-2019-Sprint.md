@@ -42,6 +42,8 @@ If there are topics, issues, bugs, features, etc that you think should be attend
 
 ## Diet & Accessibility: How can we make it easier for you?
 
+### Closes on Friday, April 5th 2019, 2PM Paris Time (8AM New York Time)
+
 If you are participating onsite and have specific requirements regarding food and/or accessibility, please mention that in this anonymous form, or email me: kshitij.chawla@inria.fr
 
 https://goo.gl/forms/jsFQhACfNLTDZBJ52
@@ -50,6 +52,8 @@ If we are unable to attend to any need we will update the status here if the for
 ***
 
 ## Participants:
+
+### On-Site Registration Closes on Friday, April 5th 2019 2PM Paris Time (8AM New York Time)
 
 **Interested in participating?**  
 On-site & remote contributors, please register yourself here before March 16.
