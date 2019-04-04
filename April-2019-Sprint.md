@@ -37,7 +37,7 @@ If there are topics, issues, bugs, features, etc that you think should be attend
    - https://github.com/nilearn/nilearn/issues/1697
    - https://github.com/nilearn/nilearn/issues/1738
    - https://neurostars.org/t/thresholded-surface-plot-with-nilearn/2992
-3. surface-based searchlight decoding (PR coming soon... Sylvain Takerkart)
+3. surface-based searchlight decoding ([PR](https://github.com/nilearn/nilearn/pull/1959) just submitted... Sylvain Takerkart)
 4. better and less resting-state examples
    - Integrate new development dataset https://github.com/nilearn/nilearn/pull/1953
    - Remove redundant examples and try to make things more didactic while lighter
@@ -84,7 +84,7 @@ Add your info at the ***end*** of this table:
 | 8 | Greg Kiar | @gkiar | 15-19 | No | ? |
 | 9 | Jake Vogel | @illdopejake | 15-19 | No | ? |
 | 10 | Elizabeth DuPre | @emdupre | 15-19 | No | ? |
-| 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 or 15-19 | No | 3 |
+| 11 | Sylvain Takerkart | @SylvainTakerkart | 15-18 | No | 3 |
 | 12 | Franz Liem | @fliem | 15-17 | No | ? |
 | 13 | Jerome-Alexis Chevalier | @ja-che | 15-19 | No | 1 |
 | 14 | Moritz Boos | __ | 15-19 (assumption) | No | ? |
