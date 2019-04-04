@@ -14,6 +14,8 @@ Centre de Recherche Interdisciplinaire (CRI)
 ```
 https://goo.gl/maps/kMxkN6cVyM42
 
+We recommend the app CityMapper to find directions instead of Google Maps, which does not cover good directions to reach Neurospin..
+
 April 16  (Tu)  
 ```
 Neurospin
