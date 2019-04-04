@@ -15,7 +15,11 @@ Centre de Recherche Interdisciplinaire (CRI)
 https://goo.gl/maps/kMxkN6cVyM42
 
 April 16  (Tu)  
- - INRIA-Saclay
+```
+Neurospin
+Centre d'études de Saclay, 91191 Gif-sur-Yvette
+```
+https://goo.gl/maps/8x2SKTboVjF2
 
 (Address/map hyperlink will be added closer to the sprint date.)
 
