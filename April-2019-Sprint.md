@@ -21,7 +21,6 @@ Centre d'études de Saclay, 91191 Gif-sur-Yvette
 ```
 https://goo.gl/maps/8x2SKTboVjF2
 
-(Address/map hyperlink will be added closer to the sprint date.)
 
 All remote contributors are welcome to join us!
 
