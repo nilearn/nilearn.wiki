@@ -48,6 +48,7 @@ If there are topics, issues, bugs, features, etc that you think should be attend
    - as an HTML Page, options to save to disk or embed in notebooks.
 7. Integrate Nistats into Nilearn.
 8. Update ADHD dataset in examples to MAIN (PR #1953) (if it is not completed before the sprint)
+8. Finish plot_img_on_surf PR (#1730)
 ***
 
 ## Diet & Accessibility: How can we make it easier for you?
