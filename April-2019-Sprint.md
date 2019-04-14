@@ -2,6 +2,7 @@
 
 **April 15-19, 2019**  
 *Greater Paris Area, France*
+### Sprint Starts At 9AM. Coffee & Croissant at 11. Don't skip breakfast.
 
 ***
 
