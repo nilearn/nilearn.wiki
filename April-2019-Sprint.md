@@ -32,10 +32,10 @@ Route outlined below is the more comfortable option.
 
 Directions:
 
-1. Take the RER B going towards Saint Remy les Chevruse, dismbark at Gare du Guichet.
-2. Follow the crowds to the bus station. Board bus 9. https://goo.gl/maps/bdwSmxPedCU2
+1. Take the RER B going towards Saint Remy les Chevruse, disembark at Gare du Guichet.
+2. Follow the crowds to the bus station (it's on the other side). Board bus 9. https://goo.gl/maps/bdwSmxPedCU2
 3. Disembark at Mare du Viviere, cross the road and through the gate.
-4. Circle around to the front of the building immediately right of the gate.
+4. Circle around to the front of the building immediately right of the gate. https://1drv.ms/u/s!AhI-l8kmfydFmdk5XCA0nGofxtsfVw
 
 All remote contributors are welcome to join us!
 
