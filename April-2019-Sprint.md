@@ -27,6 +27,15 @@ Centre d'études de Saclay, 91191 Gif-sur-Yvette
 ```
 https://goo.gl/maps/8x2SKTboVjF2
 
+The app CityMapper provides excellent directions to reach Neurospin. Recommend it.
+Route outlined below is the more comfortable option.
+
+Directions:
+
+1. Take the RER B going towards Saint Remy les Chevruse, dismbark at Gare du Guichet.
+2. Follow the crowds to the bus station. Board bus 9.
+3. Disembark at Mare du Viviere, cross the road and through the gate.
+4. Circle around to the front of the building immediately right of the gate.
 
 All remote contributors are welcome to join us!
 
