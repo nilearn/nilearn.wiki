@@ -12,6 +12,9 @@ April 15, 17, 18, 19  (M, W Th, F)
 Centre de Recherche Interdisciplinaire (CRI) 
 8 Rue Charles V 
 75004 Paris
+
+Room: Learning Center
+Enter through the Main Entrance and On the Right, there is the room with a huge Learning Center sign on top.
 ```
 https://goo.gl/maps/kMxkN6cVyM42
 
